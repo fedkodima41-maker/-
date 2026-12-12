@@ -1,7 +1,7 @@
 {
   "source": "https://poizdato.net/rozklad-poizdiv/kyiv--nizhyn/elektrychky/",
-  "checked": "2026-12-11T21:57:56+02:00",
-  "date": "2026-12-11",
+  "checked": "2026-12-12T20:44:48+02:00",
+  "date": "2026-12-12",
   "route": "Київ — Ніжин",
   "directions": {
     "kyiv_nizhyn": {
@@ -2344,20 +2344,6 @@
               "name": "Київ-Пас.(Північна)",
               "km": null,
               "arrival": "06:22",
-              "departure": "06:25"
-            },
-            {
-              "id": 33,
-              "name": "Караваєві Дачі",
-              "km": null,
-              "arrival": "06:30",
-              "departure": "06:31"
-            },
-            {
-              "id": 34,
-              "name": "Київ-Волинський",
-              "km": null,
-              "arrival": "06:34",
               "departure": null
             }
           ]
@@ -2583,6 +2569,20 @@
               "name": "Київ-Пас.(Північна)",
               "km": null,
               "arrival": "06:22",
+              "departure": "06:25"
+            },
+            {
+              "id": 33,
+              "name": "Караваєві Дачі",
+              "km": null,
+              "arrival": "06:30",
+              "departure": "06:31"
+            },
+            {
+              "id": 34,
+              "name": "Київ-Волинський",
+              "km": null,
+              "arrival": "06:34",
               "departure": null
             }
           ]
